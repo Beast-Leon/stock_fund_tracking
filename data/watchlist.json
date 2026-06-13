@@ -1,0 +1,6 @@
+[
+  {"type": "stock", "code": "600519", "name": "贵州茅台"},
+  {"type": "stock", "code": "000858", "name": "五粮液"},
+  {"type": "fund", "code": "000001", "name": "华夏成长混合"},
+  {"type": "fund", "code": "110022", "name": "易方达消费行业"}
+]
